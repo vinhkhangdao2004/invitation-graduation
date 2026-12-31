@@ -55,7 +55,7 @@ export function Ticket({ onBoard }: { onBoard: () => void }) {
                 </span>
               </div>
               <div className="t-photo">
-                <img src={photoUrl} alt="Ảnh tân khoa" />
+                <img src={photoUrl} alt="Ảnh tân kỹ sư" />
                 <div className="t-seal">
                   <small>CLASS OF</small>
                   <b>{event.classOf}</b>
@@ -74,7 +74,7 @@ export function Ticket({ onBoard }: { onBoard: () => void }) {
                 </div>
                 <div className="text-right">
                   <div className="t-code text-green">TK</div>
-                  <div className="t-city">TÂN KHOA</div>
+                  <div className="t-city">tân kỹ sư</div>
                 </div>
               </div>
               <div className="t-pax reveal">
@@ -103,7 +103,7 @@ export function Ticket({ onBoard }: { onBoard: () => void }) {
                 </div>
                 {hostName && (
                   <div className="col-span-3">
-                    <div className="t-lbl">CHUYẾN BAY CỦA TÂN KHOA</div>
+                    <div className="t-lbl">CHUYẾN BAY CỦA tân kỹ sư</div>
                     <div className="t-venue">
                       {hostName}
                       {studentId && <span className="t-sid"> · MSSV {studentId}</span>}
@@ -113,7 +113,7 @@ export function Ticket({ onBoard }: { onBoard: () => void }) {
                 <div className="col-span-3">
                   <div className="t-lbl">CỔNG KHỞI HÀNH · ĐỊA ĐIỂM</div>
                   <div className="t-venue">
-                    {event.venue.name} – {event.venue.short}
+                    {event.venue.name}
                   </div>
                 </div>
               </div>

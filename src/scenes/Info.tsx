@@ -1,8 +1,44 @@
 import gsap from 'gsap'
-import { useLayoutEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { WishForm } from '../components/WishForm'
 import { downloadIcs, googleCalendarUrl } from '../lib/calendar'
-import { asset, dateLabel, event, formatPhone, guestName, hostName, invite, mapsHref, memories, photoUrl, telHref, timeLabelLong, zaloHref } from '../lib/invite'
+import { asset, dateLabel, event, eventStart, formatPhone, guestName, hostName, invite, mapsHref, memories, photoUrl, telHref, timeLabelLong, zaloHref } from '../lib/invite'
+
+function Countdown() {
+  const [seconds, setSeconds] = useState(secondsLeft)
+
+  useEffect(() => {
+    if (!seconds) return
+    const timeout = window.setTimeout(() => setSeconds(secondsLeft()), 1000)
+    return () => window.clearTimeout(timeout)
+  }, [seconds])
+
+  const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
+
+  return (
+    <div className="mt-4 border-t border-white/10 pt-4 text-center">
+      {seconds === 0 ? (
+        <p className="font-display text-xl italic text-gold">Đã đến giờ hẹn rồi!</p>
+      ) : (
+        <>
+          <p className="font-display text-lg italic">Mình sẽ gặp nhau sau</p>
+          <div role="timer" className="mt-3 grid grid-cols-4 divide-x divide-white/10">
+            {['Ngày', 'Giờ', 'Phút', 'Giây'].map((label, i) => (
+              <div key={label}>
+                <div className="font-condensed text-3xl text-gold tabular-nums">{String(values[i]).padStart(2, '0')}</div>
+                <div className="mt-1 text-xs tracking-wider text-white/70">{label}</div>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  )
+}
+
+function secondsLeft() {
+  return Math.max(0, Math.ceil((eventStart().getTime() - Date.now()) / 1000))
+}
 
 function Card({ no, title, children }: { no: string; title: string; children: ReactNode }) {
   return (
@@ -33,7 +69,7 @@ export function Info({ onReplay }: { onReplay: () => void }) {
     <div ref={root} className="absolute inset-0 overflow-y-auto">
       <div className="mx-auto flex min-h-full max-w-md flex-col px-5 pt-20 pb-12">
         <header className="i-head flex flex-col items-center text-center">
-          <img src={photoUrl} alt="Ảnh tân khoa" className="size-28 rounded-full border-2 border-gold object-cover object-[50%_18%] shadow-xl" />
+          <img src={photoUrl} alt="Ảnh tân kỹ sư" className="size-28 rounded-full border-2 border-gold object-cover object-[85%_18%] shadow-xl" />
           <p className="mt-5 text-sm tracking-wide text-white/70">Hẹn gặp {guestName} tại</p>
           <h1 className="mt-1 font-display text-4xl leading-tight font-black text-gold">
             {event.title} {event.classOf}
@@ -47,13 +83,12 @@ export function Info({ onReplay }: { onReplay: () => void }) {
               {event.weekday}, {dateLabel}
             </p>
             <p className="mt-2 font-condensed text-3xl tracking-wide text-gold">{timeLabelLong ?? 'Giờ cụ thể sẽ báo sau'}</p>
+            {event.time && <Countdown />}
           </Card>
 
           <Card no="02" title="Địa điểm">
             <p className="font-display text-xl leading-snug font-bold">
               {event.venue.name}
-              <br />
-              {event.venue.short}
             </p>
             <a href={mapsHref} target="_blank" rel="noreferrer" className="btn-ghost mt-4">
               Mở Google Maps

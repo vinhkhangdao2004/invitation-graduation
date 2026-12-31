@@ -29,7 +29,7 @@ Bản ảnh tĩnh trước đó (nằm trong thư mục `thu-moi-tot-nghiep/` �
 2. Nền kem, ảnh vòm. **Bị chê là đơn điệu.**
 3. **Bìa tạp chí "GRADUATE."** ✅ Được chọn.
 4. **Vé máy bay "Graduation Air" (SV → TK)** ✅ Được chọn.
-5. Trang báo "Nhật Báo Tân Khoa". Chưa chọn.
+5. Trang báo "Nhật Báo tân kỹ sư". Chưa chọn.
 
 **Bài học:** chủ nhân thích phong cách **sáng tạo, có ý tưởng, kể chuyện** (concept tạp chí hoặc vé bay) hơn là khung thiệp trang trọng truyền thống. Bản web phải kế thừa 2 concept đã chọn.
 

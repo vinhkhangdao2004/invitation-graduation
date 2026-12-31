@@ -6,7 +6,7 @@ import { GoldButton } from './ui'
 type Status = 'idle' | 'sending' | 'sent' | 'error' | 'inactive'
 
 /**
- * Gửi lời chúc thẳng vào email của tân khoa.
+ * Gửi lời chúc thẳng vào email của tân kỹ sư.
  * Địa chỉ nhận nằm trong GitHub Secret SECRET_WISH_EMAIL, được prerender nhúng vào trang dưới dạng endpoint.
  * Chưa cấu hình secret → form không hiện.
  */
@@ -57,7 +57,7 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
     return (
       <div className="py-4 text-center">
         <p className="font-name text-3xl italic text-[#f4ead2]">Cảm ơn {name.trim()}!</p>
-        <p className="mt-2 text-sm text-white/70">Lời chúc đã được gửi tới tân khoa.</p>
+        <p className="mt-2 text-sm text-white/70">Lời chúc đã được gửi tới tân kỹ sư.</p>
         <GoldButton
           ghost
           className="mt-5"

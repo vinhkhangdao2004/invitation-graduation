@@ -18,7 +18,7 @@
 | 2.0s | Sticker "CHÍNH THỨC RA TRƯỜNG!" bật ra |
 | 2.2s | **Mũ tốt nghiệp và pháo giấy 3D** |
 | 2.3s | Headline *"Chính thức tốt nghiệp — hành trình mới bắt đầu."* và ngày lễ |
-| 2.7s | Lời cảm ơn, tên + MSSV tân khoa, nút **"Gửi lời chúc"**. Bấm nút mở bảng trượt từ dưới lên (tên + lời chúc). Gửi xong thì bắn pháo giấy. |
+| 2.7s | Lời cảm ơn, tên + MSSV tân kỹ sư, nút **"Gửi lời chúc"**. Bấm nút mở bảng trượt từ dưới lên (tên + lời chúc). Gửi xong thì bắn pháo giấy. |
 
 ## Mạch cảm xúc
 
@@ -95,7 +95,7 @@ Khi khách chạm: xin quyền con quay hồi chuyển (iOS), dòng chữ tan, s
 
 ## Cảnh 4: Vé Graduation Air
 
-Vé được làm theo mẫu PNG đã duyệt: header navy, ảnh tân khoa, tuyến SV → TK, hành khách, ngày, cổng và ghế, đường xé, mã vạch.
+Vé được làm theo mẫu PNG đã duyệt: header navy, ảnh tân kỹ sư, tuyến SV → TK, hành khách, ngày, cổng và ghế, đường xé, mã vạch.
 
 | t | Sự kiện |
 |---|---|
@@ -137,7 +137,7 @@ Bìa làm theo mẫu PNG đã duyệt: ảnh tràn bìa, masthead GRADUATE., cov
 - Nội dung trang thư hiện lần lượt như đang được viết, mỗi dòng cách nhau khoảng 350ms:
   1. *"Gửi {Tên khách},"* bằng chữ viết tay màu vàng đồng
   2. **Lời nhắn riêng** (trường `message` của khách), in nghiêng
-  3. Đoạn chung: *"Sau những năm tháng miệt mài, mình sắp chính thức trở thành tân khoa. Ngày vui ấy sẽ trọn vẹn hơn rất nhiều nếu có {xưng hô} ở đó."*
+  3. Đoạn chung: *"Sau những năm tháng miệt mài, mình sắp chính thức trở thành tân kỹ sư. Ngày vui ấy sẽ trọn vẹn hơn rất nhiều nếu có {xưng hô} ở đó."*
   4. **Chữ ký thật** của chủ nhân (`public/images/signature.png`, mực navy) hiện dần **từ trái sang phải như đang ký**, kèm tiếng bút. Bên dưới là dòng "Trần Vũ Bão · MSSV · Class of 2026".
 - Nút **"🎓 Tung mũ ăn mừng"**.
 
@@ -167,7 +167,7 @@ Màn hình tĩnh, rõ ràng, cuộn được. Đây là phần khách sẽ mở 
 3. **Địa điểm:** tên trường và nút **Mở Google Maps**
 4. **Lưu vào lịch:** **Google Calendar** và **Tải file .ics** (Apple/Outlook)
 5. **Liên hệ** (chỉ có trên trang khách): **Gọi** và **Zalo**
-6. **Gửi lời chúc:** form tên (điền sẵn tên khách) + lời chúc, gửi thẳng vào email tân khoa (`SECRET_WISH_EMAIL`)
+6. **Gửi lời chúc:** form tên (điền sẵn tên khách) + lời chúc, gửi thẳng vào email tân kỹ sư (`SECRET_WISH_EMAIL`)
 7. **Chân trang:** *"Sự có mặt của bạn là món quà ý nghĩa nhất."* và nút **"↺ Xem lại từ đầu"**
 
 ## Âm thanh

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { dateLabel, event, hostName, photoUrl, studentId } from '../lib/invite'
+import { event, eventDay, hostName, photoUrl, studentId } from '../lib/invite'
 import { Split } from './ui'
 
 /** Bìa tạp chí GRADUATE. dùng chung; phần chữ phía dưới (children) đổi theo trang khách / trang chính */
@@ -7,13 +7,13 @@ export function Cover({ children }: { children: ReactNode }) {
   return (
     <div className="cover">
       <div className="m-photo">
-        <img src={photoUrl} alt="Ảnh bìa tân khoa" />
+        <img src={photoUrl} alt="Ảnh bìa tân kỹ sư" />
         <div className="m-shade" />
       </div>
       <div className="m-issue z1">
         <span>Số đặc biệt</span>
         <span>
-          Tháng {dateLabel.slice(3, 5)} · {event.classOf}
+          Tháng {eventDay.month} - {eventDay.year}
         </span>
         <span>Giá: Vô giá</span>
       </div>
@@ -28,7 +28,7 @@ export function Cover({ children }: { children: ReactNode }) {
           <br />
           thanh xuân
         </p>
-        <p className="m-small">Hành trình từ tân sinh viên đến tân khoa</p>
+        <p className="m-small">Hành trình từ tân sinh viên đến tân kỹ sư</p>
         <p className="m-big m-big2">
           Sống sót qua
           <br />
@@ -46,9 +46,9 @@ export function Cover({ children }: { children: ReactNode }) {
         {hostName && <p className="m-host">{hostName}</p>}
         {studentId && <p className="m-small">MSSV {studentId}</p>}
         <p className="m-small">
-          {event.venue.name}
+          Trường Đại học
           <br />
-          {event.venue.short}
+          Công nghệ Kỹ Thuật TP.HCM
         </p>
       </div>
       <div className="sticker z4">

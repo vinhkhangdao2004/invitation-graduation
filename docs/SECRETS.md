@@ -8,7 +8,7 @@ Repo này **public**. Có **hai** dữ liệu được giữ bí mật qua GitHu
 |---|---|---|
 | Số điện thoại liên hệ | 🔒 **`SECRET_PHONE`** (GitHub Secret) | Chủ nhân không muốn số nằm trong repo |
 | Email nhận lời chúc | 🔒 **`SECRET_WISH_EMAIL`** (GitHub Secret) | Form "Gửi lời chúc" gửi thẳng vào hộp thư này |
-| Tên + MSSV tân khoa | `src/config/event.json` → `host` | Chủ nhân đồng ý công khai |
+| Tên + MSSV tân kỹ sư | `src/config/event.json` → `host` | Chủ nhân đồng ý công khai |
 | Danh sách khách (path, xưng hô, tên, lời nhắn) | `data/guests.json` (commit) | Chủ nhân tự điền bằng `npm run guests` |
 | Ảnh tốt nghiệp | `public/images/` | Chủ nhân đồng ý; ảnh đã xoá metadata EXIF |
 | Ngày, giờ, địa điểm | `src/config/event.json` | Thông tin công khai của sự kiện |
@@ -146,7 +146,7 @@ Khách có ảnh sẽ có thêm cảnh **Kỷ niệm** (xấp ảnh polaroid, ng
 
 ## Ảnh xem trước khi gửi link
 
-Khi dán link vào Zalo, Messenger hay Facebook, nền tảng sẽ hiện `public/images/og-cover.jpg` (1200×630): ảnh tốt nghiệp ở chính giữa (cắt vuông vẫn thấy rõ mặt), chữ "Lễ Tốt Nghiệp", tên tân khoa, ngày giờ. Tiêu đề hiển thị kèm ảnh là riêng cho từng khách (*"Thư mời tốt nghiệp · Gửi Anh Ngọc Thịnh"*).
+Khi dán link vào Zalo, Messenger hay Facebook, nền tảng sẽ hiện `public/images/og-cover.jpg` (1200×630): ảnh tốt nghiệp ở chính giữa (cắt vuông vẫn thấy rõ mặt), chữ "Lễ Tốt Nghiệp", tên tân kỹ sư, ngày giờ. Tiêu đề hiển thị kèm ảnh là riêng cho từng khách (*"Thư mời tốt nghiệp · Gửi Anh Ngọc Thịnh"*).
 
 - Khi thay ảnh, **đổi tên file** (ví dụ `og-cover-2.jpg`) và cập nhật `ogImage` trong `src/config/event.json`, vì các nền tảng lưu đệm ảnh cũ theo đường dẫn.
 - Link đã gửi trước đó trên Facebook/Messenger có thể vẫn hiện ảnh cũ. Dùng [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) và bấm "Scrape Again" để làm mới.

@@ -109,7 +109,7 @@ export function Magazine({ stage, onOpen, onDone }: { stage: 'magazine' | 'lette
                 ) : (
                   <p className="l-body">
                     Sau những năm tháng miệt mài cùng sách vở, đồ án và những đêm thức trắng, {guestSelf} sắp chính thức trở
-                    thành tân khoa. Ngày vui ấy sẽ trọn vẹn hơn rất nhiều nếu có {guestPronoun} ở đó.
+                    thành tân kỹ sư. Ngày vui ấy sẽ trọn vẹn hơn rất nhiều nếu có {guestPronoun} ở đó.
                   </p>
                 )}
                 <p className="l-body">
@@ -125,7 +125,7 @@ export function Magazine({ stage, onOpen, onDone }: { stage: 'magazine' | 'lette
                     <img
                       className="sign-img"
                       src={asset(event.signature)}
-                      alt={`Chữ ký của ${hostName ?? 'tân khoa'}`}
+                      alt={`Chữ ký của ${hostName ?? 'tân kỹ sư'}`}
                       width={867}
                       height={288}
                       draggable={false}
@@ -133,14 +133,14 @@ export function Magazine({ stage, onOpen, onDone }: { stage: 'magazine' | 'lette
                     />
                   </div>
                 ) : (
-                  <svg className="sign" viewBox="0 0 400 90" aria-label={hostName ?? 'Tân khoa'}>
+                  <svg className="sign" viewBox="0 0 400 90" aria-label={hostName ?? 'tân kỹ sư'}>
                     <text x="0" y="66">
-                      {hostName ?? 'Tân khoa 2026'}
+                      {hostName ?? 'tân kỹ sư 2026'}
                     </text>
                   </svg>
                 )}
                 <p className="l-sid">
-                  {hostName ?? 'Tân khoa'}
+                  {hostName ?? 'tân kỹ sư'}
                   {studentId && ` · MSSV ${studentId}`} · Class of {event.classOf}
                 </p>
               </div>

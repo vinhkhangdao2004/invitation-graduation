@@ -54,7 +54,7 @@ export function Flight({ onArrive }: { onArrive: () => void }) {
           </div>
           <div className="text-right">
             <div className="font-condensed text-3xl leading-none font-bold text-green">TK</div>
-            <div className="trk-sub">Tân khoa</div>
+            <div className="trk-sub">tân kỹ sư</div>
           </div>
         </div>
         <div className="relative mt-4 h-px bg-white/20">

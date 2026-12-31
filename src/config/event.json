@@ -2,17 +2,16 @@
   "title": "Lễ Tốt Nghiệp",
   "classOf": 2026,
   "host": {
-    "name": "Trần Vũ Bão",
-    "studentId": "22520125"
+    "name": "Đào Vĩnh Khang",
+    "studentId": ""
   },
-  "date": "2026-11-27",
-  "weekday": "Thứ Sáu",
-  "time": "10:00",
-  "endTime": "12:00",
+  "date": "2027-01-10",
+  "weekday": "Chủ Nhật",
+  "time": "11:30",
+  "endTime": "12:30",
   "venue": {
-    "name": "Trường Đại học Công nghệ Thông tin",
-    "short": "ĐHQG TP.HCM",
-    "mapsQuery": "Trường Đại học Công nghệ Thông tin - ĐHQG TP.HCM"
+    "name": "Trường Đại học Công nghệ Kỹ Thuật TP.HCM",
+    "mapsQuery": "Trường Đại học Công nghệ Kỹ Thuật TP.HCM"
   },
   "photo": "images/graduate.webp",
   "music": "audio/motivation.mp3",

@@ -42,7 +42,7 @@ function WishSheet({ onClose, onSent }: { onClose: () => void; onSent: () => voi
         <div className="mt-4 flex items-start justify-between gap-4">
           <div>
             <p className="font-condensed text-xs tracking-[0.3em] text-gold uppercase">Gửi lời chúc</p>
-            <p className="mt-1 font-name text-2xl leading-tight text-[#f4ead2] italic">Tới tân khoa {hostName ?? ''}</p>
+            <p className="mt-1 font-name text-2xl leading-tight text-[#f4ead2] italic">Tới tân kỹ sư {hostName ?? ''}</p>
           </div>
           <button
             type="button"
@@ -134,7 +134,7 @@ export function Announcement({ onBurst }: { onBurst: () => void }) {
           </p>
         )}
         <GoldButton onClick={congratulate} arrow>
-          {invite.wish ? 'Gửi lời chúc' : 'Chúc mừng tân khoa'}
+          {invite.wish ? 'Gửi lời chúc' : 'Chúc mừng tân kỹ sư'}
         </GoldButton>
       </div>
 

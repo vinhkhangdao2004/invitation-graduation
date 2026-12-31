@@ -106,8 +106,8 @@ export function metaFor(guest, event) {
       ? `Thư mời tốt nghiệp · Gửi ${who}`
       : `${event.host?.name ? `${event.host.name} đã` : 'Chính thức'} tốt nghiệp! 🎓 Class of ${event.classOf}`,
     description: who
-      ? `${event.weekday}, ${formatDate(event.date)} · ${event.venue.name} – ${event.venue.short}`
-      : `${event.venue.name} – ${event.venue.short} · Lễ tốt nghiệp ${formatDate(event.date)}`,
+      ? `${event.weekday}, ${formatDate(event.date)} · ${event.venue.name}`
+      : `${event.venue.name} · Lễ tốt nghiệp ${formatDate(event.date)}`,
   }
 }
 
@@ -137,7 +137,7 @@ export function renderPage(template, { payload, title, description, url, image }
     image && `<meta property="og:image:type" content="image/jpeg" />`,
     image && `<meta property="og:image:width" content="1200" />`,
     image && `<meta property="og:image:height" content="630" />`,
-    image && `<meta property="og:image:alt" content="Ảnh tốt nghiệp của tân khoa" />`,
+    image && `<meta property="og:image:alt" content="Ảnh tốt nghiệp của tân kỹ sư" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,

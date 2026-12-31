@@ -4,7 +4,7 @@
 
 ## Prompt gốc
 
-> Xây một trải nghiệm thư mời tốt nghiệp **cá nhân hóa theo từng khách**, cảm giác như **mở một món quà 3D**. Trang phải kể chuyện "từ Sinh viên đến Tân khoa" theo hai concept đã được chọn: **bìa tạp chí GRADUATE.** và **vé máy bay Graduation Air**. Mọi chuyển động phải có mục đích (dẫn mắt, tạo bất ngờ, nhấn thông tin), không chỉ để trang trí. Mở trên điện thoại phải mượt 60fps. Khách phải thấy **tên mình** ngay từ giây đầu tiên. Thông tin quan trọng (ngày, giờ, địa điểm, liên hệ) phải đọc được trong 5 giây, kể cả khi tắt 3D.
+> Xây một trải nghiệm thư mời tốt nghiệp **cá nhân hóa theo từng khách**, cảm giác như **mở một món quà 3D**. Trang phải kể chuyện "từ Sinh viên đến tân kỹ sư" theo hai concept đã được chọn: **bìa tạp chí GRADUATE.** và **vé máy bay Graduation Air**. Mọi chuyển động phải có mục đích (dẫn mắt, tạo bất ngờ, nhấn thông tin), không chỉ để trang trí. Mở trên điện thoại phải mượt 60fps. Khách phải thấy **tên mình** ngay từ giây đầu tiên. Thông tin quan trọng (ngày, giờ, địa điểm, liên hệ) phải đọc được trong 5 giây, kể cả khi tắt 3D.
 
 ## Hành trình người xem
 

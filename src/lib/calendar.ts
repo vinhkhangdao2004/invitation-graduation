@@ -6,7 +6,7 @@ const utcStamp = (d: Date) =>
 const dayStamp = (y: number, m: number, d: number) => `${y}${pad(m)}${pad(d)}`
 
 const title = `${event.title} ${event.classOf}`
-const location = `${event.venue.name} – ${event.venue.short}`
+const location = event.venue.name
 
 function range() {
   if (event.time) {

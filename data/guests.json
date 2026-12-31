@@ -1,149 +1,121 @@
 {
   "guests": [
     {
-      "code": "caubecaulong",
-      "honorific": "Em",
-      "name": "Gia Huy",
+      "code": "tam",
+      "honorific": "Bạn",
+      "name": "Tâm",
+      "self": "tui",
+      "message": "Cảm ơn em đã đồng hành cùng tui những ngày đầu intern tại Bosch, cùng nhau học hỏi, cùng nhau làm việc và cùng nhau trải nghiệm những điều mới mẻ."
+    },
+    {
+      "code": "phuonganh",
+      "honorific": "Bạn",
+      "name": "tui",
+      "message": "Cảm ơn em đã đồng hành cùng tui những ngày đầu intern tại Bosch, cùng nhau học hỏi, cùng nhau làm việc và cùng nhau trải nghiệm những điều mới mẻ."
+    },
+    {
+      "code": "thanhtruc",
+      "honorific": "Bạn iu",
+      "name": "Thanh Trúc",
+      "message": "Cảm ơn vì cùng 1 phe!"
+    },
+    {
+      "code": "baotran",
+      "honorific": "Bạn iu",
+      "name": "Bảo Trân",
+      "self": "tui",
+      "message": "Học chung gần 10 năm rùi, từ lớp 3 đến lớp 13 mới tách ra, tuy khác trường đại học nhưng vẫn luôn đồng hành cùng nhau. Cảm ơn vì đã luôn nhớ đến nhau!"
+    },
+    {
+      "code": "thienmanh",
+      "honorific": "Bạn",
+      "name": "Thiện Mạnh",
+      "self": "t",
+      "message": "Cảm ơn vì đã đồng hành cùng t từ những ngày đầu sinh viên, từ người lạ trở thành bạn cùng phòng và cùng giường :))"
+    },
+    {
+      "code": "huyennhi",
+      "honorific": "bé",
+      "name": "Huyền Nhi",
       "self": "anh",
-      "message": "Cảm ơn em đã đồng hành cùng anh suốt thời gian qua, và cả những trận cầu lông mướt mồ hôi mà vui hết nấc. Ra trường rồi vẫn phải hẹn nhau ra sân đó nha!"
+      "message": "Cảm ơn con nhỏ hấy ghéc này vì hay giúp đỡ tui, alo là có mặt, rủ đi ăn là đi. Thương lắm nhóe! "
     },
     {
-      "code": "top1wibuvn",
-      "honorific": "Bạn",
-      "name": "Lâm Wibu",
-      "message": "Từ hồi cấp 3 tới giờ vẫn là bro của nhau. Cảm ơn ông vì đã luôn ở đó, cùng cày game, cày anime và cày luôn cả thanh xuân. Thanks bro!"
-    },
-    {
-      "code": "minhtung",
-      "honorific": "Bạn",
-      "name": "Minh Tùng",
-      "message": "Cảm ơn fen đã đi cùng mình và hỗ trợ mình đủ thứ thời gian qua. Nhiều lúc gấp thông tin, tui gọi lúc nửa đêm fen vẫn bắt máy. Cảm ơn fen nhiều lắmm!"
-    },
-    {
-      "code": "thuynguyen",
-      "honorific": "Bạn",
-      "name": "Thuý Nguyễn"
-    },
-    {
-      "code": "antran",
-      "honorific": "Bạn",
-      "name": "An Trần",
-      "message": "Cảm ơn An vì những ngày đầu đại học cùng học, cùng làm bài và cùng chạy deadline. Những lần làm chung ấy là những kỷ niệm rất đẹp với mình."
-    },
-    {
-      "code": "anhhung",
-      "honorific": "Anh",
-      "name": "Hùng Phạm",
+      "code": "chichanh",
+      "honorific": "Chị",
+      "name": "Chanh",
       "self": "em",
-      "message": "Cảm ơn anh đã hỗ trợ em rất nhiều trong thời gian làm khoá luận. Dù mình chỉ thật sự quen nhau từ chuyến đi trip, em vẫn rất quý sự hoà đồng và dễ gần của anh."
+      "message": "Hồi nào mới đi lễ tốt nghiệp bà chị già này mà giờ đã đến lượt em rùi. Tưởng học tiếng anh xong là giải tán rùi, nhưng không. Cảm ơn chúng ta đã chơi chung tới tận bây giờ ^^"
     },
     {
-      "code": "ngocthinhzont",
-      "honorific": "Bạn",
-      "name": "Ngọc Thịnh",
-      "message": "Từ lần đầu gặp nhau hồi cấp 3, rồi thành team chiến game chung, tới giờ vẫn còn giữ liên lạc. Cảm ơn Zont vì những trận game và những năm tháng vui vẻ đó!"
+      "code": "quang",
+      "honorific": "Em",
+      "name": "Quang",
+      "self": "anh",
+      "message": "Cảm ơn đứa em tốt bụng đã đồng hành cùng anh trong thời gian qua, tốt nghiệp lẹ lẹ để tui còn đi dự nha!"
     },
     {
-      "code": "thaibao",
-      "honorific": "Bạn",
-      "name": "Nguyễn Thái Bảo",
-      "message": "Cảm ơn Bảo vì những buổi học thực hành và những lần cà phê học nhóm thời đại học. Giờ tuy ít gặp, nhưng mấy kỷ niệm đó mình vẫn nhớ."
+      "code": "phung",
+      "honorific": "bé",
+      "name": "Như Phụng",
+      "self": "anh",
+      "message": "Cảm ơn Phụng đã đồng hành cùng anh trong thời gian qua, luôn chia sẻ và tâm sự cùng nhau. Em cũng tốt nghiệp lẹ lẹ để anh còn đi dự nha!"
     },
     {
-      "code": "bancungphongtro",
-      "honorific": "Bạn",
-      "name": "Nguyễn Văn Hoà",
-      "message": "Một năm ở chung trọ, bao nhiêu bữa ăn và bao nhiêu trận cầu lông với cả nhóm, toàn là kỷ niệm vui. Ra trường rồi ít dịp gặp, nên ngày này nhất định phải có ông nha!"
-    },
-    {
-      "code": "danglinh",
-      "honorific": "Bạn",
-      "name": "Đặng Linh"
-    },
-    {
-      "code": "letiendat",
-      "honorific": "Bạn",
-      "name": "Lê Tiến Đạt"
-    },
-    {
-      "code": "thangbancap2",
-      "honorific": "Bạn",
-      "name": "Võ Tạ Đức Chánh",
-      "message": "Thằng bạn cấp 2 của mình! Lên cấp 3 rồi đại học tuy ít gặp lại, nhưng kỷ niệm hồi đó mình vẫn nhớ hoài. Lâu lắm rồi, gặp nhau một bữa nha!"
-    },
-    {
-      "code": "duylinhnguyen",
-      "honorific": "Bạn",
-      "name": "Vũ Nguyễn Duy Linh"
-    },
-    {
-      "code": "nguyenphuc",
-      "honorific": "Bạn",
-      "name": "Nguyên Phúc"
-    },
-    {
-      "code": "duytan",
-      "honorific": "Bạn",
-      "name": "Duy Tân"
-    },
-    {
-      "code": "anh_mentor_ba_bros",
-      "honorific": "Anh",
-      "name": "Huỳnh Hiệp Phát",
+      "code": "chivi",
+      "honorific": "Chị",
+      "name": "Vi",
       "self": "em",
-      "message": "Cảm ơn anh vì quãng thời gian làm việc cùng nhau với thật nhiều kỷ niệm. Hai anh em có lúc không hợp, có cả những lần tranh luận, nhưng anh vẫn là một mentor tận tâm và một người ba tuyệt vời. Chúc anh tìm được con đường riêng và thật thành công!"
+      "message": "Ngày nào đi dự tốt nghiệp chị, bây giờ cũng tới lượt em rùi. Cảm ơn chị đã đồng hành cùng em trong thời gian qua."
     },
     {
-      "code": "anhnhutnguyen",
-      "honorific": "Anh",
-      "name": "Nguyễn Minh Nhựt",
+      "code": "anhluan",
+      "honorific": "anh",
+      "name": "Luân",
       "self": "em",
-      "message": "Em thật sự ngưỡng mộ sự chăm chỉ và cách anh sắp xếp thời gian, cân bằng giữa bạn bè, bản thân, việc dạy và việc học. Suốt thời gian làm khoá luận, anh là người hướng dẫn và hỗ trợ nhóm em nhiều nhất, từ những việc nhỏ nhất. Cảm ơn anh rất nhiều!"
+      "message": "Cảm ơn anh hay giúp đỡ em từ chuyện trong ký túc xá đến chuyện học tập, cùng nhau trải qua những ngày tháng sinh viên vui vẻ."
     },
     {
-      "code": "anhtunglamchungintern",
-      "honorific": "Anh",
-      "name": "Tiến Đỗ",
-      "self": "em",
-      "message": "Cảm ơn anh vì đợt intern đáng nhớ, với rất nhiều trải nghiệm và niềm vui. Giờ mỗi người một hướng, nhưng em vẫn mong được gặp lại anh trong ngày vui này."
+      "code": "tanphuc",
+      "honorific": "Em",
+      "name": "Tấn Phúc",
+      "self": "anh",
+      "message": "Cảm ơn đứa em ở cùng tầng ký túc xá hay giúp đỡ tui, em cũng tốt nghiệp lẹ lẹ để anh còn đi dự nha!"
     },
     {
-      "code": "thanhquy",
-      "honorific": "Bạn",
-      "name": "Thành Quý"
+      "code": "tuanloc",
+      "honorific": "bạn",
+      "name": "Tuấn Lộc",
+      "self": "tui",
+      "message": "Bạn học chung từ cấp 3, cùng làm IT giống tui, dù không học chung nhưng vẫn hay hỏi thăm nhau. Cảm ơn m nhìu nha!"
     },
     {
-      "code": "thienvo",
-      "honorific": "Bạn",
-      "name": "Thiện Võ"
+        "code": "huynhhan",
+        "honorific": "bạn",
+        "name": "Huỳnh Hân",
+        "self": "anh",
+        "message": "Bạn học từ hồi cấp 3, giờ cũng là một người anh em trong ngành IT. Tuy không học chung nhưng vẫn hay quan tâm, hỏi thăm nhau. iu lắm nha!"
     },
     {
-      "code": "thanhvinh",
-      "honorific": "Bạn",
-      "name": "Thành Vinh",
-      "message": "Cấp 3 ngồi chung một lớp, đại học ngồi chung quán cà phê bàn chuyện phím, còn tương lai thì chưa biết sẽ ngồi chung ở đâu :)) Nhưng ngày này nhất định phải có fen ngồi chung với t nha!",
-      "self": "t"
+      "code": "chihieu",
+      "honorific": "bạn",
+      "name": "Chí Hiếu",
+      "self": "tui"
     },
     {
-      "code": "haihaseaveris",
-      "honorific": "Bạn",
-      "name": "Hải Hà",
-      "message": "Lâu lắm rồi mới nhắn cho Seaveris một lời mời đàng hoàng như vầy :)) Ít gặp nhưng kỷ niệm thì không ít. Ghé chung vui một bữa nha!"
+      "code": "nhihao",
+      "honorific": "bạn",
+      "name": "Nhị Hào",
+      "self": "t",
+      "message": "Cảm ơn ông trùm hardware hay giúp đỡ t trong học tập, m cũng tốt nghiệp lẹ lẹ để t còn đi dự nha!"
     },
     {
-      "code": "giadinh",
-      "honorific": "",
-      "name": "Ba, Mẹ và Em",
-      "self": "con",
-      "message": "Con đã làm được rồi! Cảm ơn Ba Mẹ đã luôn tin con, chờ con và lo cho con từng chút một.",
-      "you": "cả nhà",
-      "letter": "Tấm bằng này không chỉ của riêng con. Đó là những bữa cơm Mẹ để phần, những cuộc gọi Ba hỏi han, là tiếng cười của em gái mỗi lần con về nhà.\n\nNgày con chính thức trở thành tân khoa, điều con mong nhất là có cả nhà ở bên."
-    },
-    {
-      "code": "kiemtra",
-      "honorific": "Bạn",
-      "name": "Kiểm Tra",
-      "message": "Trang thử nghiệm để kiểm tra form gửi lời chúc. Xoá trước khi gửi link."
+      "code": "nhattien",
+      "honorific": "bạn",
+      "name": "Nhật Tiến",
+      "self": "tui",
+      "message": "Quen nhau từ cấp 3, giờ đều đi làm hết rùi. Cảm ơn ông đã là 1 phần trong khoảng thời gian đẹp nhất, sớm tốt nghiệp rồi mời tui nữa nha"
     }
+    
   ]
 }
