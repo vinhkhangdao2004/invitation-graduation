@@ -100,7 +100,9 @@
       "code": "chihieu",
       "honorific": "bạn",
       "name": "Chí Hiếu",
-      "self": "tui"
+      "self": "tui",
+      "message": "Bạn học từ hồi cấp 3, cảm ơn Hiếu đã đồng hành và giúp đỡ tui"
+
     },
     {
       "code": "nhihao",
