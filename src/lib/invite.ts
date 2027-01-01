@@ -30,8 +30,9 @@ export const memories: Memory[] = invite.guest?.memories ?? []
 export const guestName = (invite.guest ? [invite.guest.honorific, invite.guest.name].filter(Boolean).join(' ') : 'Bạn').normalize('NFC')
 /** Cách gọi ngắn trong câu văn: "anh", "bạn", "cô"… */
 export const guestPronoun = invite.guest?.you || (invite.guest?.honorific || 'bạn').toLowerCase()
-export const hostName: string | null = event.host?.name || null
-export const studentId: string | null = event.host?.studentId || null
+const host: { name: string; studentId?: string } = event.host
+export const hostName: string | null = host.name || null
+export const studentId: string | null = host.studentId || null
 /** Cách chủ nhân tự xưng với khách này: "mình" (mặc định), "em", "con"… */
 export const guestSelf = invite.guest?.self || 'mình'
 
