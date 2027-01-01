@@ -17,7 +17,7 @@
       "code": "thanhtruc",
       "honorific": "Bạn iu",
       "name": "Thanh Trúc",
-      "message": "Cảm ơn vì cùng 1 phe!"
+      "message": "Cấp 3 ngồi chung một lớp, đại học mỗi đứa 1 nơi, còn tương lai thì chưa biết sẽ ngồi chung ở đâu hay ko :)) Nhưng ngày này nhất định phải có m ngồi chung với t nha!"
     },
     {
       "code": "baotran",
@@ -115,6 +115,97 @@
       "name": "Nhật Tiến",
       "self": "tui",
       "message": "Quen nhau từ cấp 3, giờ đều đi làm hết rùi. Cảm ơn ông đã là 1 phần trong khoảng thời gian đẹp nhất, sớm tốt nghiệp rồi mời tui nữa nha"
+    },
+    {
+      "code": "anhbao",
+      "honorific": "anh",
+      "name": "Bảo",
+      "self": "em",
+      "message": "Học cùng trường, làm chung chỗ, cảm ơn anh Bảo luôn giúp đỡ em trong công việc, ngày hôm đó quay về trường cũ chúc mừng em nha anh!!"
+    },
+    {
+      "code": "anhhien",
+      "honorific": "anh",
+      "name": "Hiển",
+      "self": "em",
+      "message": "Ấn tượng đầu tiên về anh Hiển là một người hiền, thân thiện và giỏi nữa. Nếu hôm đấy rảnh anh ghé chụp với em tấm hình nha!"
+    },
+    {
+      "code": "duong",
+      "honorific": "ck",
+      "name": "Dương",
+      "self": "tui",
+      "message": "Tụi mình có khoảng thời gian intern chung, cùng nhau học hỏi, cùng nhau làm việc và cùng nhau trải nghiệm những điều mới mẻ. Cảm ơn vì đã giúp đỡ và đồng hành cùng tui trong thời gian qua."
+    },
+    {
+      "code": "anhcong",
+      "honorific": "anh",
+      "name": "Công",
+      "self": "em",
+      "message": "Em cảm thấy rất may mắn và tuyệt vời khi những ngày đầu gia nhập \"thị trường lao động\" được anh Công giúp đỡ, hướng dẫn, đồng hành và \"bảo kê\" em. Cảm ơn anh Công gấc nhìuuu !!"
+    },
+    {
+      "code": "anhvinh",
+      "honorific": "anh",
+      "name": "Vinh",
+      "self": "em",
+      "message": "Cảm ơn vì đã là 1 phần của cộng đồng tester, hay đi ăn chung và nói chiện zô zăn hóa cùng nhau!"
+    },
+    {
+      "code": "chimyan",
+      "honorific": "chị",
+      "name": "Dam An",
+      "self": "em",
+      "message": "Cảm ơn chị vì khoảng thời gian làm intern được chị giúp đỡ, nói chuyện da^m và chia sẻ những kinh nghiệm trong công việc."
+    },
+    {
+      "code": "chikhuong",
+      "honorific": "chị",
+      "name": "A K",
+      "self": "em",
+      "message": "Cảm ơn vì là 1 phần của xóm zô zăn hóa, nói chuyện da^m, và cũng hay giúp đỡ em trong cuộc sống"
+    },
+    {
+      "code": "anhkhang",
+      "honorific": "anh",
+      "name": "Khang",
+      "self": "em",
+      "message": "Cảm ơn anh Khang đã quan tâm và giúp đỡ em trong công việc, luốn chịu khó lắng nghe những âm thanh kì lạ của em <3."
+    },
+    {
+      "code": "thien",
+      "honorific": "bạn",
+      "name": "Thiện",
+      "self": "t",
+      "message": "Cảm ơn m đã đồng hành cùng t từ những ngày đầu đại học. Thường hay giúp đỡ t trong học tập, tốt nghiệp lẹ lẹ để t còn mừng nha."
+    },
+    {
+      "code": "ngochoa",
+      "honorific": "bạn",
+      "name": "Hoa",
+      "self": "tui",
+      "message": "Cảm ơn bà đã cho tui mượn bồ những lúc tui gặp khó khăn"
+    },
+    {
+      "code": "locnguyen",
+      "honorific": "bạn",
+      "name": "Nguyên",
+      "self": "tui",
+      "message": "Cảm ơn ông là người hay chỉ bài tui, và cảm ơn vì đã đẹp trai!"
+    },
+    {
+      "code": "moinguoi",
+      "honorific": "cả nhà",
+      "name": "anh, chị, em, bạn bè",
+      "self": "tui",
+      "message": "Cảm ơn mọi người đã đồng hành và là 1 phần trong quãng đời sinh viên của tui!"
+    },
+    {
+      "code": "anhlinh",
+      "honorific": "anh",
+      "name": "Linh",
+      "self": "em",
+      "message": "Cảm ơn người anh cùng trường hay giúp đỡ em trong công việc và cuộc sống!"
     }
     
   ]

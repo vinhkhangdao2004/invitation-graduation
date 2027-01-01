@@ -72,9 +72,9 @@ export function Info({ onReplay }: { onReplay: () => void }) {
           <img src={photoUrl} alt="Ảnh tân kỹ sư" className="size-28 rounded-full border-2 border-gold object-cover object-[85%_18%] shadow-xl" />
           <p className="mt-5 text-sm tracking-wide text-white/70">Hẹn gặp {guestName} tại</p>
           <h1 className="mt-1 font-display text-4xl leading-tight font-black text-gold">
-            {event.title} {event.classOf}
+            {event.title}
           </h1>
-          {hostName && <p className="mt-2 font-script text-3xl text-white/90">của {hostName}</p>}
+          {hostName && <p className="mt-2 font-script text-3xl text-white/90">của   {hostName}</p>}
         </header>
 
         <div className="mt-8 space-y-4">
@@ -93,6 +93,20 @@ export function Info({ onReplay }: { onReplay: () => void }) {
             <a href={mapsHref} target="_blank" rel="noreferrer" className="btn-ghost mt-4">
               Mở Google Maps
             </a>
+            <div className="mt-5 border-t border-white/10 pt-4">
+              <h2 className="font-display text-xl font-bold">Hướng dẫn gửi xe và địa điểm</h2>
+              <a href={asset('images/MAP.png')} target="_blank" rel="noreferrer" className="mt-3 block">
+                <img
+                  src={asset('images/MAP.png')}
+                  alt="Sơ đồ trường với lối vào bãi xe và vị trí gặp nhau dự kiến được đánh dấu đỏ"
+                  width={1274}
+                  height={1171}
+                  loading="lazy"
+                  className="w-full rounded-xl"
+                />
+                <span className="mt-2 block text-center text-sm text-gold">Nhấn vào sơ đồ để xem ảnh lớn</span>
+              </a>
+            </div>
           </Card>
 
           <Card no="03" title="Lưu vào lịch">
@@ -140,8 +154,8 @@ export function Info({ onReplay }: { onReplay: () => void }) {
           )}
         </div>
 
-        <footer className="i-foot mt-10 text-center">
-          <p className="font-display text-xl italic text-white/85">“Sự có mặt của bạn là món quà ý nghĩa nhất.”</p>
+        <footer className="i-foot @container mt-10 text-center">
+          <p className="font-display text-[min(1.25rem,4.7cqw)] whitespace-nowrap italic text-white/85">“Sự có mặt của bạn là món quà ý nghĩa nhất.”</p>
           <button type="button" onClick={onReplay} className="mt-6 text-sm tracking-widest text-gold uppercase underline-offset-4 hover:underline">
             Xem lại từ đầu
           </button>
