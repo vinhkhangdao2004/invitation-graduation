@@ -87,7 +87,7 @@ function wishEndpoint(v) {
   if (!v) return null
   if (/^https?:\/\//.test(v)) return v
   if (!/^[^\s@/]+@[^\s@/]+\.[^\s@/]+$/.test(v)) throw new Error('SECRET_WISH_EMAIL không phải email hoặc URL hợp lệ')
-  return `https://formsubmit.co/ajax/${v}`
+  return `https://formsubmit.com/ajax/${v}`
 }
 
 /** Dữ liệu nhúng vào trang. Trang chung (guest = null) không chứa số điện thoại. */

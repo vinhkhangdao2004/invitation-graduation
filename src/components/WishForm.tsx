@@ -20,6 +20,13 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
 
   if (!endpoint) return null
 
+  const recipient = endpoint.match(/^https:\/\/formsubmit\.co\/ajax\/([\w.+-]+@[\w.-]+)$/i)?.[1]
+  const subject = '🎓 Lời chúc tốt nghiệp từ ' + name.trim()
+  const mailto = recipient
+    ? 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(message.trim() + '\n\n' + name.trim())
+    : null
+
   const submit = async (e: FormEvent) => {
     e.preventDefault()
     if (!name.trim() || !message.trim() || status === 'sending') return
@@ -32,7 +39,7 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
           'Người gửi': name.trim(),
           'Lời chúc': message.trim(),
           'Trang': location.href,
-          _subject: `🎓 Lời chúc tốt nghiệp từ ${name.trim()}`,
+          _subject: subject,
           _template: 'box',
           _captcha: 'false',
           _honey: honey,
@@ -45,12 +52,13 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
         if (/activat/i.test(data.message ?? '')) return setStatus('inactive')
         throw new Error('send failed')
       }
-      setStatus('sent')
-      sfx('confetti')
-      onSent?.()
     } catch {
       setStatus('error')
+      return
     }
+    setStatus('sent')
+    sfx('confetti')
+    onSent?.()
   }
 
   if (status === 'sent') {
@@ -109,7 +117,17 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
           {status === 'sending' ? 'Đang gửi…' : 'Gửi lời chúc'}
         </GoldButton>
       </div>
-      {status === 'error' && <p className="text-sm text-[#ff9b9b]">Chưa gửi được, bạn thử lại sau ít phút nhé.</p>}
+      {status === 'error' && (
+        <p role="alert" className="text-sm text-[#ff9b9b]">
+          Chưa xác nhận được lời chúc đã gửi. Nội dung vẫn còn ở trên.
+        </p>
+      )}
+      {(status === 'error' || status === 'inactive') && mailto && (
+        <div className="text-sm text-white/80">
+          <a className="btn-ghost" href={mailto}>Mở ứng dụng email</a>
+          <p className="mt-2">Lời chúc đã được điền sẵn. Bạn nhấn Gửi trong ứng dụng email nhé.</p>
+        </div>
+      )}
       {status === 'inactive' && (
         <p className="text-sm text-[#ffd98a]">Hộp thư nhận lời chúc đang chờ kích hoạt, bạn thử lại sau một lát nhé.</p>
       )}
