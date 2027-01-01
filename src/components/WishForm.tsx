@@ -20,16 +20,18 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
 
   if (!endpoint) return null
 
-  const recipient = endpoint.match(/^https:\/\/formsubmit\.co\/ajax\/([\w.+-]+@[\w.-]+)$/i)?.[1]
+  const recipient = endpoint.startsWith('mailto:') ? endpoint.slice(7) : null
   const subject = '🎓 Lời chúc tốt nghiệp từ ' + name.trim()
-  const mailto = recipient
-    ? 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(message.trim() + '\n\n' + name.trim())
-    : null
 
   const submit = async (e: FormEvent) => {
     e.preventDefault()
     if (!name.trim() || !message.trim() || status === 'sending') return
+    if (recipient) {
+      const body = message.trim() + '\n\n' + name.trim()
+      window.location.href = 'mailto:' + encodeURIComponent(recipient).replace('%40', '@') +
+        '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)
+      return
+    }
     setStatus('sending')
     try {
       const res = await fetch(endpoint, {
@@ -114,7 +116,7 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
       <div className="flex items-center justify-between gap-3">
         <p className="text-xs text-white/45">{message.length}/1500</p>
         <GoldButton type="submit" arrow disabled={status === 'sending'}>
-          {status === 'sending' ? 'Đang gửi…' : 'Gửi lời chúc'}
+          {status === 'sending' ? 'Đang gửi…' : recipient ? 'Mở email' : 'Gửi lời chúc'}
         </GoldButton>
       </div>
       {status === 'error' && (
@@ -122,11 +124,11 @@ export function WishForm({ defaultName = '', onSent }: { defaultName?: string; o
           Chưa xác nhận được lời chúc đã gửi. Nội dung vẫn còn ở trên.
         </p>
       )}
-      {(status === 'error' || status === 'inactive') && mailto && (
-        <div className="text-sm text-white/80">
-          <a className="btn-ghost" href={mailto}>Mở ứng dụng email</a>
-          <p className="mt-2">Lời chúc đã được điền sẵn. Bạn nhấn Gửi trong ứng dụng email nhé.</p>
-        </div>
+      {recipient && (
+        <p className="text-sm text-white/80">
+          Nhấn Gửi trong ứng dụng email để hoàn tất. Nếu ứng dụng không mở, hãy sao chép lời chúc và gửi đến{' '}
+          <strong className="select-all break-all text-gold">{recipient}</strong>.
+        </p>
       )}
       {status === 'inactive' && (
         <p className="text-sm text-[#ffd98a]">Hộp thư nhận lời chúc đang chờ kích hoạt, bạn thử lại sau một lát nhé.</p>

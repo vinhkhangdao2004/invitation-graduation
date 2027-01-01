@@ -80,14 +80,14 @@ export function parseGuests(raw) {
 }
 
 /**
- * SECRET_WISH_EMAIL nhận email (gửi qua FormSubmit) hoặc một URL endpoint đầy đủ
+ * SECRET_WISH_EMAIL nhận email (mở ứng dụng thư) hoặc một URL endpoint đầy đủ
  * (ví dụ alias ngẫu nhiên của FormSubmit, hoặc dịch vụ khác nhận JSON POST).
  */
 function wishEndpoint(v) {
   if (!v) return null
   if (/^https?:\/\//.test(v)) return v
   if (!/^[^\s@/]+@[^\s@/]+\.[^\s@/]+$/.test(v)) throw new Error('SECRET_WISH_EMAIL không phải email hoặc URL hợp lệ')
-  return `https://formsubmit.com/ajax/${v}`
+  return `mailto:${v}`
 }
 
 /** Dữ liệu nhúng vào trang. Trang chung (guest = null) không chứa số điện thoại. */
